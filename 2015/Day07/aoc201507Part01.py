@@ -76,11 +76,9 @@ def get_answer(output):
             value = int(inp)
         else:
             value = get_answer(inp)
-            print(f"{inp} -> {value}")
         resolved_inputs.append(value)
 
     result = compute_outputs(resolved_inputs, function)
-    print (f"result: {result}")
     wire_values[output] = result
     return result 
 
@@ -88,7 +86,8 @@ def get_answer(output):
 # Puzzle
 def solve():
     parse_instructions()
-    get_answer('a')
+    print(get_answer('a'))
+
     return
 
 solve()
