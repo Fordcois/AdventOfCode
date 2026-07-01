@@ -86,7 +86,7 @@
 
 
 <details>
-<summary>2015 - ⭐️ 15 Stars</summary>
+<summary>2015 - ⭐️ 20 Stars</summary>
     
 | Puzzle      | Solution | Result|
 | :---        |    :----:   |   :----:    |
@@ -97,8 +97,10 @@
 | [Day 5: Doesn't He Have Intern-Elves For This?](https://adventofcode.com/2015/day/5) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day05) | ⭐️⭐️ | 
 | [Day 6: Probably A Fire Hazard](https://adventofcode.com/2015/day/6) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day06) | ⭐️⭐️ | 
 | [Day 7: Some Assembly Required](https://adventofcode.com/2015/day/7) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day07) | ⭐️⭐️ |
-| [Day 8: Matchsticks](https://adventofcode.com/2015/day/8) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day08) | ⭐️ |
-| [Day 9: All In A Single Night](https://adventofcode.com/2015/day/9) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day09) | | 
+| [Day 8: Matchsticks](https://adventofcode.com/2015/day/8) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day08) | ⭐️⭐️ |
+| [Day 9: All In A Single Night](https://adventofcode.com/2015/day/9) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day09) | ⭐️⭐️ |
+| [Day 10: Elves Look, Elves Say](https://adventofcode.com/2015/day/10) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day10) | ⭐️⭐️ |
+| [Day 11: Corporate Policy](https://adventofcode.com/2015/day/11) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day11) | | 
 </details EndOf2015Table>
 
 
