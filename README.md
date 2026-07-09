@@ -71,6 +71,14 @@
 </details EndOf2023Table>
 
 <details>
+<summary>2017 - ⭐️ 1 Stars</summary>
+
+| Puzzle      | Solution | Result|
+| :---        |    :----:   |   :----:    |
+| [Day 1: Inverse Captcha](https://adventofcode.com/2017/day/1) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2017/Day01) | ⭐️ | 
+</details EndOf2017Table>
+
+<details>
 <summary>2016 - ⭐️ 14 Stars</summary>
 
 | Puzzle      | Solution | Result|
@@ -102,6 +110,5 @@
 | [Day 10: Elves Look, Elves Say](https://adventofcode.com/2015/day/10) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day10) | ⭐️⭐️ |
 | [Day 11: Corporate Policy](https://adventofcode.com/2015/day/11) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day11) | ⭐️⭐️ |
 </details EndOf2015Table>
-
 
 
