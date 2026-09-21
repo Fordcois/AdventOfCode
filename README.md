@@ -94,7 +94,7 @@
 
 
 <details>
-<summary>2015 - ⭐️ 22 Stars</summary>
+<summary>2015 - ⭐️ 24 Stars</summary>
     
 | Puzzle      | Solution | Result|
 | :---        |    :----:   |   :----:    |
@@ -109,6 +109,7 @@
 | [Day 9: All In A Single Night](https://adventofcode.com/2015/day/9) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day09) | ⭐️⭐️ |
 | [Day 10: Elves Look, Elves Say](https://adventofcode.com/2015/day/10) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day10) | ⭐️⭐️ |
 | [Day 11: Corporate Policy](https://adventofcode.com/2015/day/11) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day11) | ⭐️⭐️ |
+| [Day 12: Jsabacusframework.Io](https://adventofcode.com/2015/day/12) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day12) | ⭐️⭐️ |
 </details EndOf2015Table>
 
 
