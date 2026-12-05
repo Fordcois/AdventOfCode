@@ -106,7 +106,7 @@
 
 
 <details>
-<summary>2015 - ⭐️ 24 Stars</summary>
+<summary>2015 - ⭐️ 26 Stars</summary>
     
 | Puzzle      | Solution | Result|
 | :---        |    :----:   |   :----:    |
@@ -122,7 +122,7 @@
 | [Day 10: Elves Look, Elves Say](https://adventofcode.com/2015/day/10) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day10) | ⭐️⭐️ |
 | [Day 11: Corporate Policy](https://adventofcode.com/2015/day/11) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day11) | ⭐️⭐️ |
 | [Day 12: Jsabacusframework.Io](https://adventofcode.com/2015/day/12) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day12) | ⭐️⭐️ |
-| [Day 13: Knights Of The Dinner Table](https://adventofcode.com/2015/day/13) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day13) | | 
+| [Day 13: Knights Of The Dinner Table](https://adventofcode.com/2015/day/13) | [Solution](https://github.com/Fordcois/AdventOfCode/tree/main/2015/Day13) | ⭐️⭐️ |
 </details EndOf2015Table>
 
 

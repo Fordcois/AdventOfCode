@@ -7,7 +7,7 @@ from utilities.read_file_as_str_list import file_as_list_of_strings
 from itertools import permutations
 
 # Substitue test/real to switch inputs
-data_set = 'test'
+data_set = 'real'
 data = file_as_list_of_strings(f'{data_set}_input.txt')
 
 happiness_map={}
@@ -24,24 +24,20 @@ def create_dictionary():
 def find_table_happiness(table_list):
     table = table_list + (table_list[0],)
     happiness_score = 0
-    for index,person in enumerate(table[:-1]):
-        score = happiness_map[person][table[index+1]]
-        print (f"{person} -> {table[index+1]} -> {score}")
-        happiness_score += score
+    for index,person in enumerate(table):
+        if index-1 >= 0:
+            happiness_score += happiness_map[table[index]][table[index-1]]
+
+        if index+1 <= len(table_list):
+            happiness_score += happiness_map[table[index]][table[index+1]]
 
     return happiness_score
-        
-            
+
+
 # Puzzle
 def solve():
     create_dictionary()
-    print (find_table_happiness(('David','Alice','Bob','Carol')))
-    # score = max(find_table_happiness(p) for p in permutations(happiness_map))
-    # print (score)
-    # for p in permutations(happiness_map):
+    score = max(find_table_happiness(p) for p in permutations(happiness_map))
+    print (score)
 
-    #     find_table_happiness(p)
-    
-    # find_table_happiness(('Alice', 'Bob', 'Carol', 'David'))
-    return True
 solve()
